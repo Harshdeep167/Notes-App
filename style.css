@@ -65,6 +65,9 @@ body {
   border: none;
   height: 400px;
   width: 100%;
+  overflow: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   padding: 20px;
 }
 
